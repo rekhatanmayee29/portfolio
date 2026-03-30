@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Rekha Tanmayee</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .resume-page {
+      background: #0f0f0f;
+      color: white;
+      min-height: 100vh;
+      padding-top: 120px;
+      padding-bottom: 80px;
+    }
+
+    .resume-container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .resume-title {
+      font-size: 56px;
+      margin-bottom: 60px;
+    }
+
+    .resume-section {
+      margin-bottom: 60px;
+    }
+
+    .resume-section h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid rgba(255,255,255,0.2);
+      padding-bottom: 10px;
+    }
+
+    .resume-card {
+      background: rgba(255,255,255,0.05);
+      padding: 25px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+
+    .resume-card:hover {
+      background: rgba(255,255,255,0.08);
+      transform: translateY(-4px);
+    }
+
+    .resume-card h3 {
+      margin-bottom: 6px;
+      font-size: 20px;
+    }
+
+    .resume-card h4 {
+      font-weight: normal;
+      opacity: 0.8;
+      margin-bottom: 10px;
+    }
+
+    .resume-card p {
+      opacity: 0.85;
+      line-height: 1.6;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .skill-box h4 {
+      margin-bottom: 10px;
+    }
+
+    .skill-box ul {
+      padding-left: 18px;
+      line-height: 1.8;
+      opacity: 0.85;
+    }
+
+    /* Tablet */
+    @media (max-width: 900px) {
+      .resume-page {
+        padding-top: 100px;
+        padding-bottom: 60px;
+      }
+
+      .resume-title {
+        font-size: 40px;
+        margin-bottom: 40px;
+      }
+
+      .resume-section h2 {
+        font-size: 26px;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 480px) {
+      .resume-page {
+        padding-top: 90px;
+        padding-bottom: 50px;
+      }
+
+      .resume-container {
+        width: 92%;
+      }
+
+      .resume-title {
+        font-size: 30px;
+        margin-bottom: 30px;
+      }
+
+      .resume-section {
+        margin-bottom: 40px;
+      }
+
+      .resume-section h2 {
+        font-size: 20px;
+        margin-bottom: 14px;
+      }
+
+      .resume-card {
+        padding: 18px;
+      }
+
+      .resume-card h3 {
+        font-size: 16px;
+      }
+
+      .resume-card h4 {
+        font-size: 13px;
+      }
+
+      .resume-card p {
+        font-size: 13px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .skill-box {
+        padding: 14px;
+      }
+
+      .skill-box h4 {
+        font-size: 13px;
+      }
+
+      .skill-box ul {
+        font-size: 12px;
+        padding-left: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">ART</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="interests.html">Interests</a>
+      <a href="resume.html">Resume</a>
+      <a href="connect.html">Connect</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="closeMenu()">Home</a>
+    <a href="interests.html" onclick="closeMenu()">Interests</a>
+    <a href="resume.html" onclick="closeMenu()">Resume</a>
+    <a href="connect.html" onclick="closeMenu()">Connect</a>
+  </div>
+
+  <section class="resume-page">
+    <div class="resume-container">
+      <h1 class="resume-title">My Resume</h1>
+
+      <!-- EDUCATION -->
+      <div class="resume-section">
+        <h2>Education</h2>
+        <div class="resume-card">
+          <h3>KIET Group of Institutions</h3>
+          <h4>B.Tech Artificial Intelligence & Data Science — Class of 2027</h4>
+          <p>Affiliated to JNTUK</p>
+          <p><strong>CGPA:</strong> 8.6 (78%)</p>
+        </div>
+        <div class="resume-card">
+          <h3>Aditya Educational Institutions</h3>
+          <h4>Intermediate MPC — Class of 2023</h4>
+          <p>AP State Board</p>
+          <p><strong>Percentage:</strong> 94.5%</p>
+        </div>
+        <div class="resume-card">
+          <h3>Akshara School</h3>
+          <h4>Matriculation — Class of 2021</h4>
+          <p>CBSE</p>
+          <p><strong>Percentage:</strong> 90%</p>
+        </div>
+      </div>
+
+      <!-- LEADERSHIP -->
+      <div class="resume-section">
+        <h2>Leadership & Extracurriculars</h2>
+        <div class="resume-card">
+          <h3>KW's Silver Tongue Toastmasters Club</h3>
+          <h4>Club President & Master of Ceremonies</h4>
+          <p>Leading club operations, mentoring members and hosting impactful programs that build communication and leadership.</p>
+        </div>
+        <div class="resume-card">
+          <h3>KIET Group of Institutions</h3>
+          <h4>Single Point of Contact (SPOC) • Team Leader • Volunteer</h4>
+          <p>Coordinated multiple college programs and led teams to successfully organize campus events.</p>
+        </div>
+        <div class="resume-card">
+          <h3>Aravindh Vinayak Vidhyalayam</h3>
+          <h4>Student Coordinator</h4>
+          <p>Organized student activities and facilitated communication between students and administration.</p>
+        </div>
+        <div class="resume-card">
+          <h3>Akshara School</h3>
+          <h4>Class Leader & School Captain</h4>
+          <p>Developed early leadership, communication, and teamwork skills.</p>
+        </div>
+      </div>
+
+      <!-- SKILLS -->
+      <div class="resume-section">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h4>Communication & Leadership</h4>
+            <ul>
+              <li>Public Speaking</li>
+              <li>Team Management</li>
+              <li>Leadership</li>
+              <li>Communication</li>
+            </ul>
+          </div>
+          <div class="skill-box">
+            <h4>Design & Outreach</h4>
+            <ul>
+              <li>Canva</li>
+              <li>Poster Designing</li>
+              <li>Social Media Management</li>
+            </ul>
+          </div>
+          <div class="skill-box">
+            <h4>Programming</h4>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Python</li>
+            </ul>
+          </div>
+          <div class="skill-box">
+            <h4>Productivity Tools</h4>
+            <ul>
+              <li>Microsoft Word</li>
+              <li>Excel</li>
+              <li>PowerPoint</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- CERTIFICATIONS -->
+      <div class="resume-section">
+        <h2>Certifications</h2>
+        <div class="resume-card">
+          <p>Your certifications will appear here.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+      document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    });
+
+    function closeMenu() {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  </script>
+
+</body>
+</html>

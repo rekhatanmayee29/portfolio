@@ -1,0 +1,394 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0c0c0c;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ─── NAVBAR ─────────────────────────────────── */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 40px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  transition: opacity 0.3s;
+}
+
+.navbar a:hover {
+  opacity: 0.7;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 4px;
+  z-index: 1100;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger open state */
+.hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Mobile nav menu */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.96);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  z-index: 1050;
+}
+
+.mobile-menu.open {
+  display: flex;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  transition: opacity 0.3s;
+}
+
+.mobile-menu a:hover {
+  opacity: 0.6;
+}
+
+/* ─── HERO ───────────────────────────────────── */
+.hero {
+  height: 100vh;
+  background: url("background.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 650px;
+}
+
+.intro {
+  font-size: 16px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 70px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.tagline {
+  font-size: 15px;
+  opacity: 0.75;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: white;
+  color: black;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* ─── STORY ──────────────────────────────────── */
+.story {
+  padding: 120px 10%;
+}
+
+.story-container {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+}
+
+.story-text h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.story-text p {
+  margin-bottom: 15px;
+  opacity: 0.85;
+  line-height: 1.7;
+}
+
+.story-image img {
+  width: 320px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* ─── QUOTE ──────────────────────────────────── */
+.quote-section {
+  background: #0f0f0f;
+  padding: 140px 20px;
+  text-align: center;
+}
+
+.quote-intro {
+  font-size: 18px;
+  opacity: 0.6;
+  margin-bottom: 30px;
+}
+
+.quote-text {
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: auto;
+}
+
+.quote-author {
+  margin-top: 40px;
+  font-size: 20px;
+  opacity: 0.75;
+}
+
+/* ─── FOOTER ─────────────────────────────────── */
+.footer {
+  text-align: center;
+  padding: 40px;
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+/* ════════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 900px)
+════════════════════════════════════════════════ */
+@media (max-width: 900px) {
+
+  /* Navbar */
+  .navbar {
+    padding: 18px 6%;
+  }
+
+  .navbar nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 0 6%;
+    align-items: flex-end;
+    padding-bottom: 80px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero h3 {
+    font-size: 18px;
+  }
+
+  /* Story */
+  .story {
+    padding: 80px 6%;
+  }
+
+  .story-container {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .story-text h2 {
+    font-size: 36px;
+  }
+
+  .story-image img {
+    width: 260px;
+  }
+
+  /* Quote */
+  .quote-section {
+    padding: 80px 8%;
+  }
+
+  .quote-text {
+    font-size: 28px;
+  }
+
+  .quote-author {
+    font-size: 16px;
+  }
+}
+
+/* ════════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 480px)
+════════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  /* Navbar */
+  .navbar {
+    padding: 16px 5%;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 0 5%;
+    padding-bottom: 60px;
+    align-items: flex-end;
+  }
+
+  .intro {
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero h3 {
+    font-size: 15px;
+  }
+
+  .tagline {
+    font-size: 13px;
+  }
+
+  .btn {
+    padding: 10px 22px;
+    font-size: 14px;
+  }
+
+  /* Story */
+  .story {
+    padding: 60px 5%;
+  }
+
+  .story-container {
+    gap: 30px;
+  }
+
+  .story-text h2 {
+    font-size: 28px;
+  }
+
+  .story-text p {
+    font-size: 14px;
+  }
+
+  .story-image img {
+    width: 200px;
+  }
+
+  /* Quote */
+  .quote-section {
+    padding: 60px 5%;
+  }
+
+  .quote-intro {
+    font-size: 14px;
+  }
+
+  .quote-text {
+    font-size: 20px;
+    line-height: 1.7;
+  }
+
+  .quote-author {
+    font-size: 14px;
+    margin-top: 24px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 30px 5%;
+    font-size: 12px;
+  }
+}
